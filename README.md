@@ -121,6 +121,7 @@
 | [0412-fizz-buzz](https://github.com/Mishra559/DSAquestios/tree/master/0412-fizz-buzz) |
 | [0451-sort-characters-by-frequency](https://github.com/Mishra559/DSAquestios/tree/master/0451-sort-characters-by-frequency) |
 | [0520-detect-capital](https://github.com/Mishra559/DSAquestios/tree/master/0520-detect-capital) |
+| [0535-encode-and-decode-tinyurl](https://github.com/Mishra559/DSAquestios/tree/master/0535-encode-and-decode-tinyurl) |
 | [0647-palindromic-substrings](https://github.com/Mishra559/DSAquestios/tree/master/0647-palindromic-substrings) |
 | [0657-robot-return-to-origin](https://github.com/Mishra559/DSAquestios/tree/master/0657-robot-return-to-origin) |
 | [0771-jewels-and-stones](https://github.com/Mishra559/DSAquestios/tree/master/0771-jewels-and-stones) |
@@ -269,6 +270,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/Mishra559/DSAquestios/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Mishra559/DSAquestios/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/Mishra559/DSAquestios/tree/master/0451-sort-characters-by-frequency) |
+| [0535-encode-and-decode-tinyurl](https://github.com/Mishra559/DSAquestios/tree/master/0535-encode-and-decode-tinyurl) |
 | [0771-jewels-and-stones](https://github.com/Mishra559/DSAquestios/tree/master/0771-jewels-and-stones) |
 | [0929-unique-email-addresses](https://github.com/Mishra559/DSAquestios/tree/master/0929-unique-email-addresses) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Mishra559/DSAquestios/tree/master/0961-n-repeated-element-in-size-2n-array) |
@@ -579,6 +581,7 @@
 ## Hash Function
 |  |
 | ------- |
+| [0535-encode-and-decode-tinyurl](https://github.com/Mishra559/DSAquestios/tree/master/0535-encode-and-decode-tinyurl) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Mishra559/DSAquestios/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Monotonic Stack
 |  |
@@ -591,5 +594,6 @@
 ## Design
 |  |
 | ------- |
+| [0535-encode-and-decode-tinyurl](https://github.com/Mishra559/DSAquestios/tree/master/0535-encode-and-decode-tinyurl) |
 | [1603-design-parking-system](https://github.com/Mishra559/DSAquestios/tree/master/1603-design-parking-system) |
 <!---LeetCode Topics End-->
