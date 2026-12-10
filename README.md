@@ -505,6 +505,7 @@
 | [0619-biggest-single-number](https://github.com/Mishra559/DSAquestios/tree/master/0619-biggest-single-number) |
 | [0620-not-boring-movies](https://github.com/Mishra559/DSAquestios/tree/master/0620-not-boring-movies) |
 | [0627-swap-sex-of-employees](https://github.com/Mishra559/DSAquestios/tree/master/0627-swap-sex-of-employees) |
+| [1068-product-sales-analysis-i](https://github.com/Mishra559/DSAquestios/tree/master/1068-product-sales-analysis-i) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/Mishra559/DSAquestios/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Mishra559/DSAquestios/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1683-invalid-tweets](https://github.com/Mishra559/DSAquestios/tree/master/1683-invalid-tweets) |
