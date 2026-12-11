@@ -25,12 +25,7 @@ class Solution {
                     i++;
                 }
 
-                if(map.containsKey(sb1.toString())){
-                    sb.append(map.get(sb1.toString()));
-                }
-                else{
-                    sb.append('?');
-                }
+                sb.append(map.getOrDefault(sb1.toString(), "?"));
                 
             }
             else{
