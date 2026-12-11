@@ -47,6 +47,7 @@
 | [1833-maximum-ice-cream-bars](https://github.com/Mishra559/DSAquestios/tree/master/1833-maximum-ice-cream-bars) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Mishra559/DSAquestios/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Mishra559/DSAquestios/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2022-convert-1d-array-into-2d-array](https://github.com/Mishra559/DSAquestios/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Mishra559/DSAquestios/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/Mishra559/DSAquestios/tree/master/2057-smallest-index-with-equal-value) |
 | [2079-watering-plants](https://github.com/Mishra559/DSAquestios/tree/master/2079-watering-plants) |
@@ -467,6 +468,7 @@
 | [1603-design-parking-system](https://github.com/Mishra559/DSAquestios/tree/master/1603-design-parking-system) |
 | [1688-count-of-matches-in-tournament](https://github.com/Mishra559/DSAquestios/tree/master/1688-count-of-matches-in-tournament) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/Mishra559/DSAquestios/tree/master/1945-sum-of-digits-of-string-after-convert) |
+| [2022-convert-1d-array-into-2d-array](https://github.com/Mishra559/DSAquestios/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2079-watering-plants](https://github.com/Mishra559/DSAquestios/tree/master/2079-watering-plants) |
 | [2109-adding-spaces-to-a-string](https://github.com/Mishra559/DSAquestios/tree/master/2109-adding-spaces-to-a-string) |
 | [2138-divide-a-string-into-groups-of-size-k](https://github.com/Mishra559/DSAquestios/tree/master/2138-divide-a-string-into-groups-of-size-k) |
@@ -551,6 +553,7 @@
 | ------- |
 | [0867-transpose-matrix](https://github.com/Mishra559/DSAquestios/tree/master/0867-transpose-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Mishra559/DSAquestios/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [2022-convert-1d-array-into-2d-array](https://github.com/Mishra559/DSAquestios/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/Mishra559/DSAquestios/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2643-row-with-maximum-ones](https://github.com/Mishra559/DSAquestios/tree/master/2643-row-with-maximum-ones) |
 | [2965-find-missing-and-repeated-values](https://github.com/Mishra559/DSAquestios/tree/master/2965-find-missing-and-repeated-values) |
