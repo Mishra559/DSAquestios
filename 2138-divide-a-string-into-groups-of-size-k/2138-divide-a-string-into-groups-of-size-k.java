@@ -1,9 +1,15 @@
 class Solution {
     public String[] divideString(String s, int k, char fill) {
 
-        List<String> list = new ArrayList<>();
+        //List<String> list = new ArrayList<>();
+
+        int n = (s.length() + k - 1) / k;
+
+        String[] strArr = new String[n];
 
         char[] arr = s.toCharArray();
+
+        int j = 0;
 
 
         int count = 0;
@@ -14,7 +20,7 @@ class Solution {
             sb.append(ch);
             count++;
             if(count == k){
-                list.add(sb.toString());
+               strArr[j++] = sb.toString();
                 sb = new StringBuilder();
                 count = 0;
             }
@@ -27,10 +33,10 @@ class Solution {
                 sb.append(fill);
                 x--;
             }
-            list.add(sb.toString());
+            strArr[j] = sb.toString();
         }
 
-        return list.toArray(String[]::new);
+        return strArr;
         
     }
 }
