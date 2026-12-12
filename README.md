@@ -45,6 +45,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Mishra559/DSAquestios/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Mishra559/DSAquestios/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1833-maximum-ice-cream-bars](https://github.com/Mishra559/DSAquestios/tree/master/1833-maximum-ice-cream-bars) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/Mishra559/DSAquestios/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Mishra559/DSAquestios/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Mishra559/DSAquestios/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Mishra559/DSAquestios/tree/master/2022-convert-1d-array-into-2d-array) |
@@ -389,6 +390,7 @@
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/Mishra559/DSAquestios/tree/master/1619-mean-of-array-after-removing-some-elements) |
 | [1833-maximum-ice-cream-bars](https://github.com/Mishra559/DSAquestios/tree/master/1833-maximum-ice-cream-bars) |
 | [1859-sorting-the-sentence](https://github.com/Mishra559/DSAquestios/tree/master/1859-sorting-the-sentence) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/Mishra559/DSAquestios/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mishra559/DSAquestios/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/Mishra559/DSAquestios/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Mishra559/DSAquestios/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
@@ -618,4 +620,8 @@
 | ------- |
 | [0535-encode-and-decode-tinyurl](https://github.com/Mishra559/DSAquestios/tree/master/0535-encode-and-decode-tinyurl) |
 | [1603-design-parking-system](https://github.com/Mishra559/DSAquestios/tree/master/1603-design-parking-system) |
+## Quicksort
+|  |
+| ------- |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/Mishra559/DSAquestios/tree/master/1913-maximum-product-difference-between-two-pairs) |
 <!---LeetCode Topics End-->
