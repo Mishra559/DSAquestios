@@ -229,6 +229,7 @@
 | [1323-maximum-69-number](https://github.com/Mishra559/DSAquestios/tree/master/1323-maximum-69-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Mishra559/DSAquestios/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/Mishra559/DSAquestios/tree/master/1486-xor-operation-in-an-array) |
+| [1641-count-sorted-vowel-strings](https://github.com/Mishra559/DSAquestios/tree/master/1641-count-sorted-vowel-strings) |
 | [1688-count-of-matches-in-tournament](https://github.com/Mishra559/DSAquestios/tree/master/1688-count-of-matches-in-tournament) |
 | [1780-check-if-number-is-a-sum-of-powers-of-three](https://github.com/Mishra559/DSAquestios/tree/master/1780-check-if-number-is-a-sum-of-powers-of-three) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/Mishra559/DSAquestios/tree/master/1812-determine-color-of-a-chessboard-square) |
@@ -530,6 +531,7 @@
 ## Combinatorics
 |  |
 | ------- |
+| [1641-count-sorted-vowel-strings](https://github.com/Mishra559/DSAquestios/tree/master/1641-count-sorted-vowel-strings) |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Mishra559/DSAquestios/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 ## Database
 |  |
@@ -608,6 +610,7 @@
 |  |
 | ------- |
 | [0647-palindromic-substrings](https://github.com/Mishra559/DSAquestios/tree/master/0647-palindromic-substrings) |
+| [1641-count-sorted-vowel-strings](https://github.com/Mishra559/DSAquestios/tree/master/1641-count-sorted-vowel-strings) |
 ## Trie
 |  |
 | ------- |
