@@ -14,6 +14,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/Mishra559/DSAquestios/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Mishra559/DSAquestios/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0506-relative-ranks](https://github.com/Mishra559/DSAquestios/tree/master/0506-relative-ranks) |
+| [0682-baseball-game](https://github.com/Mishra559/DSAquestios/tree/master/0682-baseball-game) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Mishra559/DSAquestios/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0806-number-of-lines-to-write-string](https://github.com/Mishra559/DSAquestios/tree/master/0806-number-of-lines-to-write-string) |
 | [0867-transpose-matrix](https://github.com/Mishra559/DSAquestios/tree/master/0867-transpose-matrix) |
@@ -473,6 +474,7 @@
 | [0258-add-digits](https://github.com/Mishra559/DSAquestios/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Mishra559/DSAquestios/tree/master/0412-fizz-buzz) |
 | [0657-robot-return-to-origin](https://github.com/Mishra559/DSAquestios/tree/master/0657-robot-return-to-origin) |
+| [0682-baseball-game](https://github.com/Mishra559/DSAquestios/tree/master/0682-baseball-game) |
 | [0867-transpose-matrix](https://github.com/Mishra559/DSAquestios/tree/master/0867-transpose-matrix) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Mishra559/DSAquestios/tree/master/1389-create-target-array-in-the-given-order) |
 | [1603-design-parking-system](https://github.com/Mishra559/DSAquestios/tree/master/1603-design-parking-system) |
@@ -517,6 +519,7 @@
 ## Stack
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/Mishra559/DSAquestios/tree/master/0682-baseball-game) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Mishra559/DSAquestios/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Mishra559/DSAquestios/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1544-make-the-string-great](https://github.com/Mishra559/DSAquestios/tree/master/1544-make-the-string-great) |
