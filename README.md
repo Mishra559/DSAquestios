@@ -616,6 +616,7 @@
 ## Trie
 |  |
 | ------- |
+| [0386-lexicographical-numbers](https://github.com/Mishra559/DSAquestios/tree/master/0386-lexicographical-numbers) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Mishra559/DSAquestios/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Rolling Hash
 |  |
@@ -643,4 +644,8 @@
 |  |
 | ------- |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/Mishra559/DSAquestios/tree/master/1913-maximum-product-difference-between-two-pairs) |
+## Depth-First Search
+|  |
+| ------- |
+| [0386-lexicographical-numbers](https://github.com/Mishra559/DSAquestios/tree/master/0386-lexicographical-numbers) |
 <!---LeetCode Topics End-->
