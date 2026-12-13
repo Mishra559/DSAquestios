@@ -11,11 +11,6 @@ class Solution {
                 continue;
             }
 
-            if (num.length() == 2 && num.charAt(0) == num.charAt(1)) {
-                count++;
-                continue;
-            }
-
             int firstSum = 0;
             int secondSum = 0;
 
