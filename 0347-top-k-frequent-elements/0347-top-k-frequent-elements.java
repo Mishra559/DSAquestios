@@ -9,11 +9,6 @@ class Solution {
             map.put(x, map.getOrDefault(x, 0) + 1);
         }
 
-        List<Integer> frequencies = map.values()
-                .stream()
-                .sorted(Comparator.reverseOrder())
-                .toList();
-
         List<Map.Entry<Integer, Integer>> list = new ArrayList<>(map.entrySet());
 
         list.sort(Map.Entry.comparingByValue(
