@@ -229,6 +229,7 @@
 | [1323-maximum-69-number](https://github.com/Mishra559/DSAquestios/tree/master/1323-maximum-69-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Mishra559/DSAquestios/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/Mishra559/DSAquestios/tree/master/1486-xor-operation-in-an-array) |
+| [1492-the-kth-factor-of-n](https://github.com/Mishra559/DSAquestios/tree/master/1492-the-kth-factor-of-n) |
 | [1641-count-sorted-vowel-strings](https://github.com/Mishra559/DSAquestios/tree/master/1641-count-sorted-vowel-strings) |
 | [1688-count-of-matches-in-tournament](https://github.com/Mishra559/DSAquestios/tree/master/1688-count-of-matches-in-tournament) |
 | [1780-check-if-number-is-a-sum-of-powers-of-three](https://github.com/Mishra559/DSAquestios/tree/master/1780-check-if-number-is-a-sum-of-powers-of-three) |
@@ -338,6 +339,7 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Mishra559/DSAquestios/tree/master/0258-add-digits) |
+| [1492-the-kth-factor-of-n](https://github.com/Mishra559/DSAquestios/tree/master/1492-the-kth-factor-of-n) |
 | [1952-three-divisors](https://github.com/Mishra559/DSAquestios/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Mishra559/DSAquestios/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/Mishra559/DSAquestios/tree/master/2413-smallest-even-multiple) |
@@ -648,4 +650,8 @@
 |  |
 | ------- |
 | [0386-lexicographical-numbers](https://github.com/Mishra559/DSAquestios/tree/master/0386-lexicographical-numbers) |
+## Prime Factorization
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/Mishra559/DSAquestios/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->
