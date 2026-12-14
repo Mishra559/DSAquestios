@@ -7,7 +7,7 @@ class Solution {
             set.add(x);
         }
 
-        for(int x:nums){
+        for(int x:set){
 
             int reverse = reverseDigit(x);
 
