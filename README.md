@@ -148,6 +148,7 @@
 | [1507-reformat-date](https://github.com/Mishra559/DSAquestios/tree/master/1507-reformat-date) |
 | [1528-shuffle-string](https://github.com/Mishra559/DSAquestios/tree/master/1528-shuffle-string) |
 | [1544-make-the-string-great](https://github.com/Mishra559/DSAquestios/tree/master/1544-make-the-string-great) |
+| [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Mishra559/DSAquestios/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/Mishra559/DSAquestios/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1773-count-items-matching-a-rule](https://github.com/Mishra559/DSAquestios/tree/master/1773-count-items-matching-a-rule) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Mishra559/DSAquestios/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -608,6 +609,7 @@
 |  |
 | ------- |
 | [1323-maximum-69-number](https://github.com/Mishra559/DSAquestios/tree/master/1323-maximum-69-number) |
+| [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Mishra559/DSAquestios/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1833-maximum-ice-cream-bars](https://github.com/Mishra559/DSAquestios/tree/master/1833-maximum-ice-cream-bars) |
 | [1903-largest-odd-number-in-string](https://github.com/Mishra559/DSAquestios/tree/master/1903-largest-odd-number-in-string) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Mishra559/DSAquestios/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
