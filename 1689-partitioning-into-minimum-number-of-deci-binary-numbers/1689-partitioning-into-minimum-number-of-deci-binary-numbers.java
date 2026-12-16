@@ -3,11 +3,12 @@ class Solution {
 
         int result = 0;
 
-        for(char ch:n.toCharArray()){
+        for(int i = 9;i>=0;i--){
 
-            int x = ch - '0';
-
-            result = Math.max(x,result);
+            if(n.indexOf(Integer.toString(i)) != -1){
+                result = i;
+                break;
+            }
         }
 
         return result;
