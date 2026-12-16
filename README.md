@@ -221,6 +221,7 @@
 | [3921-score-validator](https://github.com/Mishra559/DSAquestios/tree/master/3921-score-validator) |
 | [3931-check-adjacent-digit-differences](https://github.com/Mishra559/DSAquestios/tree/master/3931-check-adjacent-digit-differences) |
 | [3941-password-strength](https://github.com/Mishra559/DSAquestios/tree/master/3941-password-strength) |
+| [4106-find-mismatched-segments-between-two-strings](https://github.com/Mishra559/DSAquestios/tree/master/4106-find-mismatched-segments-between-two-strings) |
 ## Math
 |  |
 | ------- |
