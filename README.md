@@ -145,6 +145,7 @@
 | [1189-maximum-number-of-balloons](https://github.com/Mishra559/DSAquestios/tree/master/1189-maximum-number-of-balloons) |
 | [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/Mishra559/DSAquestios/tree/master/1309-decrypt-string-from-alphabet-to-integer-mapping) |
 | [1332-remove-palindromic-subsequences](https://github.com/Mishra559/DSAquestios/tree/master/1332-remove-palindromic-subsequences) |
+| [1374-generate-a-string-with-characters-that-have-odd-counts](https://github.com/Mishra559/DSAquestios/tree/master/1374-generate-a-string-with-characters-that-have-odd-counts) |
 | [1408-string-matching-in-an-array](https://github.com/Mishra559/DSAquestios/tree/master/1408-string-matching-in-an-array) |
 | [1446-consecutive-characters](https://github.com/Mishra559/DSAquestios/tree/master/1446-consecutive-characters) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/Mishra559/DSAquestios/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
