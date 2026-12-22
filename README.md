@@ -389,6 +389,7 @@
 | [0268-missing-number](https://github.com/Mishra559/DSAquestios/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/Mishra559/DSAquestios/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Mishra559/DSAquestios/tree/master/0349-intersection-of-two-arrays) |
+| [0374-guess-number-higher-or-lower](https://github.com/Mishra559/DSAquestios/tree/master/0374-guess-number-higher-or-lower) |
 | [0633-sum-of-square-numbers](https://github.com/Mishra559/DSAquestios/tree/master/0633-sum-of-square-numbers) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Mishra559/DSAquestios/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Mishra559/DSAquestios/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -686,4 +687,5 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Mishra559/DSAquestios/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/Mishra559/DSAquestios/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
