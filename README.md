@@ -387,6 +387,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Mishra559/DSAquestios/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Mishra559/DSAquestios/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Mishra559/DSAquestios/tree/master/0349-intersection-of-two-arrays) |
 | [0633-sum-of-square-numbers](https://github.com/Mishra559/DSAquestios/tree/master/0633-sum-of-square-numbers) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Mishra559/DSAquestios/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -681,4 +682,8 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Mishra559/DSAquestios/tree/master/0347-top-k-frequent-elements) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Mishra559/DSAquestios/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
